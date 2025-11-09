@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #2C244E;
+  --color-secondary: #1F1741;
+  --color-terciary: #F4D683;
+  --color-quartenary: #D23A4F;
+}
+
+* {
+  font-family: "Pixelify Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+  background-color: #1F1741;
+}
