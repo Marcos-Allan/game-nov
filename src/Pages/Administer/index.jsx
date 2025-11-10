@@ -92,7 +92,7 @@ export default function Administer() {
         
         {newPersons.map((user) => (
           <div
-            className={`relative w-[90%] border-2 ${user._id === my._id ? "border-quartenary" : 'border-terciary'} flex items-center justify-between mb-6 py-3`}
+            className={`relative w-[90%] border-2 ${my !== null && user._id === my._id ? "border-quartenary" : 'border-terciary'} flex items-center justify-between mb-6 py-3`}
           >
             <div
               onClick={() => {
@@ -116,7 +116,7 @@ export default function Administer() {
 
             <div className={`flex items-center pl-3.5 grow`}>
               <div
-                className={`relative w-[100px] h-[100px] mr-3 ${user._id === my._id ? "bg-quartenary" : 'bg-terciary'} p-0.5`}
+                className={`relative w-[100px] h-[100px] mr-3 ${my !== null && user._id === my._id ? "bg-quartenary" : 'bg-terciary'} p-0.5`}
               >
                 <div
                   className={`w-full h-full`}
@@ -127,9 +127,9 @@ export default function Administer() {
                 <div className={`absolute top-0 right-0 w-2.5 h-2.5 bg-secondary`} />
                 <div className={`absolute bottom-0 right-0 w-2.5 h-2.5 bg-secondary`} />
               </div>
-              <p className={`${user._id === my._id ? "text-quartenary" : 'text-terciary'} text-[20px]`}>{user.name} {user._id === my._id && "(Você)"}</p>
+              <p className={`${my !== null && user._id === my._id ? "text-quartenary" : 'text-terciary'} text-[20px]`}>{user.name} {my !== null && user._id === my._id && "(Você)"}</p>
             </div>
-            <h2 className={`mx-5 text-center text-4xl ${user._id === my._id ? "text-quartenary" : 'text-terciary'}`}>
+            <h2 className={`mx-5 text-center text-4xl ${my !== null && user._id === my._id ? "text-quartenary" : 'text-terciary'}`}>
               {user.points}
             </h2>
           </div>
